@@ -165,3 +165,9 @@ PortSwigger     --           --           Starting
 ![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=58A6FF&style=flat-square&label=Profile+Views)
 
 </div>
+
+---
+
+## 📫 Get in Touch
+
+For security professionals: Questions about offensive development, red teaming, or security topics? I'm always up for a chat. Reach out on Twitter or via email.
