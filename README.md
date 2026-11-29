@@ -21,13 +21,13 @@ root@ronramadani:~# cat /etc/motto
 
 ## `$ cat /proc/self/status`
 
-I'm Ron, an offensive security researcher and bug bounty hunter based in Pristina, Kosovo. I hunt for the assumptions software makes when it thinks nobody's watching: an endpoint that never asks who you are, a binary that believes its input, a protocol that trusts the wire.
-
-A scanner can name a port. It can't tell you why a feature trusts the wrong person. That's where I come in. I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
+I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
 
 Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. To understand the defender's side, I'm building a purple-team lab with Wazuh and Suricata. I attack my own setup, then study what the detections caught and what slipped through.
 
 I think like an attacker and report like an engineer.
+
+All computers are broken, in one way or another. I just like finding out how.
 
 ---
 
