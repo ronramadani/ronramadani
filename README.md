@@ -21,9 +21,9 @@ root@ronramadani:~# cat /etc/motto
 
 ## `$ cat /proc/self/status`
 
-Offensive security researcher and vulnerability analyst operating out of Pristina, Kosovo. My work sits at the intersection of **penetration testing**, **reverse engineering**, and **vulnerability research** — understanding software at the binary level to find what scanners miss.
+Offensive security researcher and vulnerability analyst operating out of Pristina, Kosovo. I move between web applications, infrastructure, and the code that holds them together. A scanner can name a port. It cannot tell you why a feature trusts the wrong person.
 
-I approach targets the way real adversaries do: mapping attack surfaces, deconstructing binaries, intercepting protocols, and chaining low-severity findings into critical impact. Whether it's tearing apart a compiled binary in Ghidra, tracing execution flow through obfuscated malware, or walking an Active Directory kill chain from initial foothold to domain admin — the methodology is the same: **systematic, documented, reproducible**.
+I approach a target the way an attacker would, then write it down the way an engineer should. Map the surface, intercept the traffic, read the implementation, and chain small mistakes into something that matters. Web, binary, or protocol, the method stays the same: **systematic, documented, reproducible**.
 
 ---
 
