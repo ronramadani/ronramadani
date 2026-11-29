@@ -114,12 +114,12 @@ I approach a target the way an attacker would, then write it down the way an eng
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**security-homelab**](https://github.com/ronramadani/security-homelab) | Purple team home lab — attack simulation, SIEM detection, and forensic analysis | `Wazuh` `Suricata` `Docker` |
-| [**pentest-reports**](https://github.com/ronramadani/pentest-reports) | Professional penetration test reports from HTB, THM, and lab environments | `Nmap` `Burp Suite` `Metasploit` |
-| [**security-scripts**](https://github.com/ronramadani/security-scripts) | Python & Bash automation for recon, enumeration, and vulnerability analysis | `Python` `Bash` |
-| [**web-vuln-lab**](https://github.com/ronramadani/web-vuln-lab) | Custom vulnerable web app for OWASP Top 10 practice and exploit development | `Python` `Flask` `Docker` |
-| [**ctf-writeups**](https://github.com/ronramadani/ctf-writeups) | Detailed CTF solutions from HackTheBox, TryHackMe, and competitions | `Markdown` |
-| [**bug-bounty-toolkit**](https://github.com/ronramadani/bug-bounty-toolkit) | Custom recon and automation tools for bug bounty hunting | `Python` `Bash` |
+| **security-homelab** | Purple team home lab — attack simulation, SIEM detection, and forensic analysis | `Wazuh` `Suricata` `Docker` |
+| **pentest-reports** | Professional penetration test reports from HTB, THM, and lab environments | `Nmap` `Burp Suite` `Metasploit` |
+| **security-scripts** | Python & Bash automation for recon, enumeration, and vulnerability analysis | `Python` `Bash` |
+| **web-vuln-lab** | Custom vulnerable web app for OWASP Top 10 practice and exploit development | `Python` `Flask` `Docker` |
+| **ctf-writeups** | Detailed CTF solutions from HackTheBox, TryHackMe, and competitions | `Markdown` |
+| **bug-bounty-toolkit** | Custom recon and automation tools for bug bounty hunting | `Python` `Bash` |
 
 ---
 
