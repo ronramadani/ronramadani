@@ -2,7 +2,7 @@
 
 # Ron Ramadani
 
-**Offensive Security Researcher | Bug Bounty Hunter | Red Team Enthusiast**
+**Offensive Security Researcher | Bug Bounty Hunter | Reverse Engineer**
 
 [![Location](https://img.shields.io/badge/Kosovo-Pristina-blue?style=flat-square&logo=googlemaps&logoColor=white)](https://en.wikipedia.org/wiki/Pristina)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-494649?style=flat-square&logo=hackerone&logoColor=white)](https://hackerone.com/cryptography)
@@ -41,6 +41,7 @@ I approach targets the way real adversaries do: mapping attack surfaces, deconst
 | `Completed` | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
 | `In Progress` | NSE 1 - SP | Fortinet |
 | `In Progress` | Shell Scripting Using Bash | The Linux Foundation |
+| `In Progress` | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
 
 ---
 
