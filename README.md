@@ -23,7 +23,7 @@ root@ronramadani:~# cat /etc/motto
 
 I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
 
-Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. To understand the defender's side, I'm building a purple-team lab with Wazuh and Suricata. I attack my own setup, then study what the detections caught and what slipped through.
+Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. I stay on the attack: a web request, a binary, or a packet capture, followed until a small mistake becomes a real break.
 
 I think like an attacker and report like an engineer.
 
