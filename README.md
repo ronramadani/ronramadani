@@ -29,6 +29,12 @@ I approach targets the way real adversaries do: mapping attack surfaces, deconst
 
 ## Certifications & Training
 
+### Hall of Fame
+
+<a href="https://www.credly.com/badges/a38c1e90-c552-4d36-b817-8b012fa3d03a/public_url"><img src="assets/certs/ocfa.png" alt="OPSWAT Cybersecurity Fundamentals Associate (OCFA)" width="100" height="100" /></a>
+<a href="https://www.credly.com/badges/15f7639d-2160-48af-b767-99df5f2d4b5d/public_url"><img src="assets/certs/icip.png" alt="OPSWAT Introduction to Critical Infrastructure Protection (ICIP)" width="100" height="100" /></a>
+<br /><br />
+
 | Status | Certification | Issuer |
 |--------|---------------|--------|
 | `Completed` | OPSWAT Cybersecurity Fundamentals Associate (OCFA) | OPSWAT |
