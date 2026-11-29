@@ -27,7 +27,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 I think like an attacker and report like an engineer.
 
-All computers are broken, in one way or another. I just like finding out how.
+> *All computers are broken, in one way or another. I just like finding out how.*
 
 ---
 
