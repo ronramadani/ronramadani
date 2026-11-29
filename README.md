@@ -12,7 +12,7 @@ root@ronramadani:~# whoami
 > Offensive Security Researcher
 
 root@ronramadani:~# cat /etc/motto
-> All computers are broken, in one way or another.
+> All computers are broken, in one way or another. I just like finding out how.
 ```
 
 </div>
@@ -21,9 +21,13 @@ root@ronramadani:~# cat /etc/motto
 
 ## `$ cat /proc/self/status`
 
-Offensive security researcher and vulnerability analyst operating out of Pristina, Kosovo. I move between web applications, infrastructure, and the code that holds them together. A scanner can name a port. It cannot tell you why a feature trusts the wrong person.
+I'm Ron, an offensive security researcher and bug bounty hunter based in Pristina, Kosovo. I hunt for the assumptions software makes when it thinks nobody's watching: an endpoint that never asks who you are, a binary that believes its input, a protocol that trusts the wire.
 
-I approach a target the way an attacker would, then write it down the way an engineer should. Map the surface, intercept the traffic, read the implementation, and chain small mistakes into something that matters. Web, binary, or protocol, the method stays the same: **systematic, documented, reproducible**.
+A scanner can name a port. It can't tell you why a feature trusts the wrong person. That's where I come in. I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
+
+Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. To understand the defender's side, I'm building a purple-team lab with Wazuh and Suricata. I attack my own setup, then study what the detections caught and what slipped through.
+
+I think like an attacker and report like an engineer.
 
 ---
 
