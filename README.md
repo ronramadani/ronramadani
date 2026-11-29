@@ -79,6 +79,8 @@ I approach targets the way real adversaries do: mapping attack surfaces, deconst
 <img src="assets/badges/javascript.png" alt="JavaScript" height="28" />
 <img src="assets/badges/csharp.png" alt="C#" height="28" />
 <img src="assets/badges/powershell.png" alt="PowerShell" height="28" />
+<img src="assets/badges/go.png" alt="Go" height="28" />
+<img src="assets/badges/markdown.png" alt="Markdown" height="28" />
 
 **Platforms & Infrastructure**
 
@@ -87,6 +89,13 @@ I approach targets the way real adversaries do: mapping attack surfaces, deconst
 <img src="assets/badges/vbox.png" alt="VirtualBox" height="28" />
 <img src="assets/badges/docker.png" alt="Docker" height="28" />
 <img src="assets/badges/kubernetes.png" alt="Kubernetes" height="28" />
+<img src="assets/badges/apache.png" alt="Apache" height="28" />
+<img src="assets/badges/nginx.png" alt="Nginx" height="28" />
+<img src="assets/badges/aws.png" alt="AWS" height="28" />
+<img src="assets/badges/googlecloud.png" alt="Google Cloud" height="28" />
+<img src="assets/badges/azure.png" alt="Azure" height="28" />
+<img src="assets/badges/digitalocean.png" alt="DigitalOcean" height="28" />
+<img src="assets/badges/windowsterminal.png" alt="Windows Terminal" height="28" />
 <img src="assets/badges/wireguard.png" alt="WireGuard" height="28" />
 <img src="assets/badges/tor.png" alt="Tor" height="28" />
 
