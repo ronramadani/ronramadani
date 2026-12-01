@@ -62,16 +62,16 @@ I think like an attacker and report like an engineer.
 <img src="https://img.shields.io/badge/SQLMap-1B5E20?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNCIgeT0iMyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjIuNSIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQiIHk9IjUuNSIgd2lkdGg9IjQuMiIgaGVpZ2h0PSIyLjUiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSI0IiB5PSI4IiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjIuNSIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQiIHk9IjEwLjUiIHdpZHRoPSIxNiIgaGVpZ2h0PSIyLjUiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIxNS44IiB5PSIxMyIgd2lkdGg9IjQuMiIgaGVpZ2h0PSIyLjUiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIxNS44IiB5PSIxNS41IiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjIuNSIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQiIHk9IjE4IiB3aWR0aD0iMTYiIGhlaWdodD0iMi41IiBmaWxsPSIjZmZmIi8%2BPC9zdmc%2B&logoColor=fff&style=flat" height="25" alt="SQLMap" />
 <img src="https://img.shields.io/badge/Hashcat-000?logo=hashcat&logoColor=fff&style=flat" height="25" alt="Hashcat" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=fff&style=flat" height="25" alt="Postman" />
-<img src="assets/badges/flat-openbullet.png" height="25" alt="OpenBullet" />
-<img src="assets/badges/flat-caido.png" height="25" alt="Caido" />
+<img src="assets/badges/mark-openbullet.png" height="25" alt="OpenBullet" />
+<img src="assets/badges/mark-caido.png" height="25" alt="Caido" />
 
 **Reverse Engineering & Binary Analysis**
 
 <img src="https://img.shields.io/badge/Radare2-1A1A1A?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgZmlsbD0ibm9uZSI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTSA1LjUgMjUgUSAxMS43IDI0LjQgMTQgMjcgTCAxNC41IDMxIEwgMTUgMjcgTCAzMCAyNi41IEwgMTUgMjUuNSBMIDI5LjUgMjUgTCAzMS41IDI5IEwgMzMgMjguNSBRIDI5LjggMjkuOCAzMSAzNS41IEwgMzIuNSAzNSBMIDUzLjUgMjUgTCA1My41IDI2IEwgNTIgMjYuNSBMIDU0IDI3IEwgNTQuNSAzOSBMIDU1LjUgMjcgTCA1NiAzNiBMIDc5LjUgMjUgTCA3OS41IDI2IEwgNzggMjYuNSBMIDgwIDI3IEwgODAgNTIuNSBMIDc4LjUgNTMgTCA3OC41IDU0IEwgODAgNTQuNSBMIDc4LjUgNTUgTCA1NiA0NCBMIDU1LjUgNTMgTCA1NC41IDQxIEwgNTQgNTIuNSBMIDUzIDUzLjUgTCA1My41IDU1IEwgMzEgNDQgTCAzMSA1MyBMIDExIDUzIFEgOS45IDUwLjMgMTIuNSA1MSBMIDEyLjUgNTAgTCAxMSA0OS41IEwgMTMgNDkgTCAxMi41IDM2IEwgMTIgNDAgTCA4LjUgNDIgTCA0LjUgNDIgTCAxIDM5LjUgTCAyIDM3LjUgTCAwIDM3LjUgUSAyIDM2LjUgMCAzNS41IEwgMSAzMC41IEwgMCAyOC41IEwgNS41IDI1IFogTSA2IDI2IEwgNiAyNyBMIDEwIDI3IEwgNiAyNiBaIE0gNzcgMjcgTCA3NyAyOCBMIDc4IDI4IEwgNzcgMjcgWiBNIDMwIDI5IEwgMjkgMzkgTCAzMCAzOSBMIDMwIDI5IFogTSAxNCAzMiBRIDE1IDM4IDE0IDUxIEwgMTUgNTEgTCAxNSAzNSBMIDE0IDMyIFogTSA0MSAzMiBMIDQxIDMzIEwgNDIgMzMgTCA0MSAzMiBaIE0gMzcgMzQgTCAzNyAzNSBMIDM4IDM1IEwgMzcgMzQgWiBNIDYxIDM1IEwgNjEgMzYgTCA2MiAzNiBMIDYxIDM1IFogTSA1NyAzNyBMIDU3IDM4IEwgNTggMzggTCA1NyAzNyBaIE0gNiA0MCBMIDYgNDEgTCA4IDQxIEwgNiA0MCBaIE0gMzAgNDEgTCAyOSA1MSBMIDMwIDUxIEwgMzAgNDEgWiBNIDYzIDQ1IEwgNjMgNDYgTCA2NCA0NiBMIDYzIDQ1IFogTSA2NyA0NyBMIDY3IDQ4IEwgNjggNDggTCA2NyA0NyBaICIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0gOS41IDUxIEwgMTAgNTIuNSBMIDkgNTIuNSBMIDkuNSA1MSBaICIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0gMzIuNSA1MSBMIDMzIDUyLjUgTCAzMiA1Mi41IEwgMzIuNSA1MSBaICIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0gMTEuNSA1NCBMIDMxIDU0LjUgTCAxMS41IDU1IEwgMTEuNSA1NCBaICIvPjwvc3ZnPg%3D%3D&logoColor=fff&style=flat" height="25" alt="Radare2" />
-<img src="assets/badges/flat-x64dbg.png" height="25" alt="x64dbg" />
+<img src="assets/badges/mark-x64dbg.png" height="25" alt="x64dbg" />
 <img src="https://img.shields.io/badge/dnSpy-512BD4?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNyI%2BPHJlY3QgeD0iMi4xIiB5PSI4LjMiIHdpZHRoPSIxMC42IiBoZWlnaHQ9IjEwLjYiIHJ4PSIxLjUiLz48cmVjdCB4PSI2LjYiIHk9IjUuMiIgd2lkdGg9IjEwLjYiIGhlaWdodD0iMTAuNiIgcng9IjEuNSIvPjxyZWN0IHg9IjExLjEiIHk9IjIiIHdpZHRoPSIxMC42IiBoZWlnaHQ9IjEwLjYiIHJ4PSIxLjUiLz48L2c%2BPC9zdmc%2B&logoColor=fff&style=flat" height="25" alt="dnSpy" />
-<img src="assets/badges/flat-binaryninja.png" height="25" alt="Binary Ninja" />
-<img src="assets/badges/flat-ghidra.png" height="25" alt="Ghidra" />
+<img src="assets/badges/mark-binaryninja.png" height="25" alt="Binary Ninja" />
+<img src="assets/badges/mark-ghidra.png" height="25" alt="Ghidra" />
 
 **Network Interception & Traffic Analysis**
 
