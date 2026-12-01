@@ -180,7 +180,7 @@ PortSwigger     --           --           Starting
 
 ## 📫 Get in Touch
 
-For security professionals: Questions about offensive development, red teaming, or security topics? I'm always up for a chat. Reach out via [email](mailto:ronramadani@users.noreply.github.com).
+For security professionals: Questions about offensive development, red teaming, or security topics? I'm always up for a chat. Reach out via [email](mailto:ronnramadani@gmail.com).
 
 ---
 
@@ -191,3 +191,27 @@ For security professionals: Questions about offensive development, red teaming, 
 ![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=58A6FF&style=flat-square&label=Profile+Views)
 
 </div>
+
+### Reach Out
+
+If you want to reach out securely you can use my GPG key.
+
+<pre>
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: User-ID: Ron Ramadani &lt;ronnramadani@gmail.com&gt;
+Comment: Type: Ed25519
+Comment: Usage: Signing, Encryption
+Comment: Fingerprint: 33A625852179545F4B22219DE2A628FB063C5F6F
+
+xjMEaw8EKxYJKwYBBAHaRw8BAQdAoonXWtd56GWYxxahvdZM90Mf7MgHw1bA/v1R
+eGahdNDNJVJvbiBSYW1hZGFuaSA8cm9ubnJhbWFkYW5pQGdtYWlsLmNvbT7ChQQT
+FggALQUCaw8EKwIbAwILCQMVCAoCFgICHgEWIQQzpiWFIXlUX0siIZ3ipij7Bjxf
+bwAKCRDipij7Bjxfb91YAP94Ut9H9RAYWXCnt3dphMpYQrIKoSI7h9ijcJTDnNl0
+FwD9Gzhkp2gBAHeczijRTHu2/pgpKfhY6PC9u0gTF/W/3g/OOARrDwQrEgorBgEE
+AZdVAQUBAQdAW6BxuQfcSNRVx7TMBn9aE5Wn2huEMsLqInNDIyLEFT0DAQgHwngE
+GBYIACAFAmsPBCsCGwwWIQQzpiWFIXlUX0siIZ3ipij7BjxfbwAKCRDipij7Bjxf
+b4eLAQCS4A8phGqQLzrPfyFW7sgWZexUDtUUWRQySxMzmjFHFwEAzE63r6WKBQ9i
+Ho+9m3SbkGBf4MA9ca1lzkZfEOpA4A4=
+=7DAj
+-----END PGP PUBLIC KEY BLOCK-----
+</pre>
