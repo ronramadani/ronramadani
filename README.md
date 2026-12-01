@@ -55,60 +55,60 @@ I think like an attacker and report like an engineer.
 
 **Exploitation & Offensive Tooling**
 
-<img src="assets/badges/nmap.png" alt="Nmap" height="28" />
-<img src="assets/badges/hydra.png" alt="Hydra" height="28" />
-<img src="assets/badges/metasploit.png" alt="Metasploit" height="28" />
-<img src="assets/badges/burp.png" alt="Burp Suite" height="28" />
-<img src="assets/badges/sqlmap.png" alt="SQLMap" height="28" />
-<img src="assets/badges/hashcat.png" alt="Hashcat" height="28" />
-<img src="assets/badges/postman.png" alt="Postman" height="28" />
-<img src="assets/badges/openbullet.png" alt="OpenBullet" height="28" />
-<img src="assets/badges/caido.png" alt="Caido" height="28" />
+<img src="https://img.shields.io/badge/Nmap-0E83CD?style=flat" height="25" alt="Nmap" />
+<img src="https://img.shields.io/badge/Hydra-B71C1C?style=flat" height="25" alt="Hydra" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?logo=metasploit&logoColor=fff&style=flat" height="25" alt="Metasploit" />
+<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?logo=burpsuite&logoColor=fff&style=flat" height="25" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/SQLMap-1B5E20?style=flat" height="25" alt="SQLMap" />
+<img src="https://img.shields.io/badge/Hashcat-000?logo=hashcat&logoColor=fff&style=flat" height="25" alt="Hashcat" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=fff&style=flat" height="25" alt="Postman" />
+<img src="https://img.shields.io/badge/OpenBullet-111111?style=flat" height="25" alt="OpenBullet" />
+<img src="https://img.shields.io/badge/Caido-5B2D8E?style=flat" height="25" alt="Caido" />
 
 **Reverse Engineering & Binary Analysis**
 
-<img src="assets/badges/radare2.png" alt="Radare2" height="28" />
-<img src="assets/badges/x64dbg-beetle.png" alt="x64dbg" height="28" />
-<img src="assets/badges/dnspy.png" alt="dnSpy" height="28" />
-<img src="assets/badges/binaryninja.png" alt="Binary Ninja" height="28" />
-<img src="assets/badges/ghidra.png" alt="Ghidra" height="28" />
+<img src="https://img.shields.io/badge/Radare2-1A1A1A?style=flat" height="25" alt="Radare2" />
+<img src="https://img.shields.io/badge/x64dbg-1B4332?style=flat" height="25" alt="x64dbg" />
+<img src="https://img.shields.io/badge/dnSpy-512BD4?style=flat" height="25" alt="dnSpy" />
+<img src="https://img.shields.io/badge/Binary%20Ninja-E91A12?style=flat" height="25" alt="Binary Ninja" />
+<img src="https://img.shields.io/badge/Ghidra-14532D?style=flat" height="25" alt="Ghidra" />
 
 **Network Interception & Traffic Analysis**
 
-<img src="assets/badges/tcpdump.png" alt="tcpdump" height="28" />
-<img src="assets/badges/wireshark.png" alt="Wireshark" height="28" />
-<img src="assets/badges/fiddler.png" alt="Fiddler" height="28" />
-<img src="assets/badges/mitm.png" alt="mitmproxy" height="28" />
+<img src="https://img.shields.io/badge/tcpdump-37474F?style=flat" height="25" alt="tcpdump" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=fff&style=flat" height="25" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Fiddler-2E7D32?style=flat" height="25" alt="Fiddler" />
+<img src="https://img.shields.io/badge/mitmproxy-C2410C?style=flat" height="25" alt="mitmproxy" />
 
 **Languages & Scripting**
 
-<img src="assets/badges/asm.png" alt="x86 Assembly" height="28" />
-<img src="assets/badges/c.png" alt="C" height="28" />
-<img src="assets/badges/bash.png" alt="Bash" height="28" />
-<img src="assets/badges/sql.png" alt="SQL" height="28" />
-<img src="assets/badges/python.png" alt="Python" height="28" />
-<img src="assets/badges/javascript.png" alt="JavaScript" height="28" />
-<img src="assets/badges/csharp.png" alt="C#" height="28" />
-<img src="assets/badges/powershell.png" alt="PowerShell" height="28" />
-<img src="assets/badges/go.png" alt="Go" height="28" />
-<img src="assets/badges/markdown.png" alt="Markdown" height="28" />
+<img src="https://img.shields.io/badge/x86-3F3F46?style=flat" height="25" alt="x86 Assembly" />
+<img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=000&style=flat" height="25" alt="C" />
+<img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?logo=gnubash&logoColor=fff&style=flat" height="25" alt="Bash" />
+<img src="https://img.shields.io/badge/SQL-336791?style=flat" height="25" alt="SQL" />
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat" height="25" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat" height="25" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C%20Sharp-239120?logo=csharp&logoColor=fff&style=flat" height="25" alt="C#" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=fff&style=flat" height="25" alt="PowerShell" />
+<img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff&style=flat" height="25" alt="Go" />
+<img src="https://img.shields.io/badge/Markdown-000?logo=markdown&logoColor=fff&style=flat" height="25" alt="Markdown" />
 
 **Platforms & Infrastructure**
 
-<img src="assets/badges/kali.png" alt="Kali Linux" height="28" />
-<img src="assets/badges/qemu.png" alt="QEMU" height="28" />
-<img src="assets/badges/vbox.png" alt="VirtualBox" height="28" />
-<img src="assets/badges/docker.png" alt="Docker" height="28" />
-<img src="assets/badges/kubernetes.png" alt="Kubernetes" height="28" />
-<img src="assets/badges/apache.png" alt="Apache" height="28" />
-<img src="assets/badges/nginx.png" alt="Nginx" height="28" />
-<img src="assets/badges/aws.png" alt="AWS" height="28" />
-<img src="assets/badges/googlecloud.png" alt="Google Cloud" height="28" />
-<img src="assets/badges/azure.png" alt="Azure" height="28" />
-<img src="assets/badges/digitalocean.png" alt="DigitalOcean" height="28" />
-<img src="assets/badges/windowsterminal.png" alt="Windows Terminal" height="28" />
-<img src="assets/badges/wireguard.png" alt="WireGuard" height="28" />
-<img src="assets/badges/tor.png" alt="Tor" height="28" />
+<img src="https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff&style=flat" height="25" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/QEMU-FF6600?logo=qemu&logoColor=fff&style=flat" height="25" alt="QEMU" />
+<img src="https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=fff&style=flat" height="25" alt="VirtualBox" />
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=flat" height="25" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff&style=flat" height="25" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=fff&style=flat" height="25" alt="Apache" />
+<img src="https://img.shields.io/badge/NGINX-009639?logo=nginx&logoColor=fff&style=flat" height="25" alt="Nginx" />
+<img src="https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=232F3E&style=flat" height="25" alt="AWS" />
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=fff&style=flat" height="25" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?logo=microsoftazure&logoColor=fff&style=flat" height="25" alt="Azure" />
+<img src="https://img.shields.io/badge/DigitalOcean-0080FF?logo=digitalocean&logoColor=fff&style=flat" height="25" alt="DigitalOcean" />
+<img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?logo=windowsterminal&logoColor=fff&style=flat" height="25" alt="Windows Terminal" />
+<img src="https://img.shields.io/badge/WireGuard-88171A?logo=wireguard&logoColor=fff&style=flat" height="25" alt="WireGuard" />
+<img src="https://img.shields.io/badge/Tor-7D4698?logo=torproject&logoColor=fff&style=flat" height="25" alt="Tor" />
 
 </div>
 
