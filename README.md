@@ -86,22 +86,38 @@ I think like an attacker and report like an engineer.
 <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=000&style=flat" height="25" alt="C" />
 <img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?logo=gnubash&logoColor=fff&style=flat" height="25" alt="Bash" />
 <img src="https://img.shields.io/badge/SQL-336791?style=flat" height="25" alt="SQL" />
+<img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=fff&style=flat" height="25" alt="SQLite" />
 <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat" height="25" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat" height="25" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=flat" height="25" alt="TypeScript" />
+<img src="https://img.shields.io/badge/jQuery-0769AD?logo=jquery&logoColor=fff&style=flat" height="25" alt="jQuery" />
 <img src="https://img.shields.io/badge/C%20Sharp-239120?logo=csharp&logoColor=fff&style=flat" height="25" alt="C#" />
+<img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff&style=flat" height="25" alt=".NET" />
 <img src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=fff&style=flat" height="25" alt="PowerShell" />
 <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff&style=flat" height="25" alt="Go" />
+<img src="https://img.shields.io/badge/Node.js-393?logo=nodedotjs&logoColor=fff&style=flat" height="25" alt="Node.js" />
+<img src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=fff&style=flat" height="25" alt="Electron" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=flat" height="25" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/MUI-007FFF?logo=mui&logoColor=fff&style=flat" height="25" alt="MUI" />
+<img src="https://img.shields.io/badge/JetBrains-000?logo=jetbrains&logoColor=fff&style=flat" height="25" alt="JetBrains" />
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=flat" height="25" alt="Visual Studio Code" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=fff&style=flat" height="25" alt="Figma" />
 <img src="https://img.shields.io/badge/Markdown-000?logo=markdown&logoColor=fff&style=flat" height="25" alt="Markdown" />
 
 **Platforms & Infrastructure**
 
 <img src="https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff&style=flat" height="25" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat" height="25" alt="Linux" />
+<img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=fff&style=flat" height="25" alt="Windows" />
 <img src="https://img.shields.io/badge/QEMU-FF6600?logo=qemu&logoColor=fff&style=flat" height="25" alt="QEMU" />
 <img src="https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=fff&style=flat" height="25" alt="VirtualBox" />
 <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=flat" height="25" alt="Docker" />
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff&style=flat" height="25" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Ansible-E00?logo=ansible&logoColor=fff&style=flat" height="25" alt="Ansible" />
 <img src="https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=fff&style=flat" height="25" alt="Apache" />
 <img src="https://img.shields.io/badge/NGINX-009639?logo=nginx&logoColor=fff&style=flat" height="25" alt="Nginx" />
+<img src="https://img.shields.io/badge/Elastic-005571?logo=elastic&logoColor=fff&style=flat" height="25" alt="Elastic" />
+<img src="https://img.shields.io/badge/Kibana-005571?logo=kibana&logoColor=fff&style=flat" height="25" alt="Kibana" />
 <img src="https://img.shields.io/badge/AWS-FF9900?logo=amazonaws&logoColor=232F3E&style=flat" height="25" alt="AWS" />
 <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=fff&style=flat" height="25" alt="Google Cloud" />
 <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?logo=microsoftazure&logoColor=fff&style=flat" height="25" alt="Azure" />
