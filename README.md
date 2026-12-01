@@ -178,20 +178,6 @@ PortSwigger     --           --           Starting
 
 ---
 
-## 📫 Get in Touch
-
-For security professionals: Questions about offensive development, red teaming, or security topics? I'm always up for a chat. Reach out via [email](mailto:ronnramadani@gmail.com).
-
----
-
-<div align="center">
-
-*"The best time to plant a tree was 20 years ago. The second best time is now."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=58A6FF&style=flat-square&label=Profile+Views)
-
-</div>
-
 ### Reach Out
 
 If you want to reach out securely you can use my GPG key.
@@ -215,3 +201,11 @@ Ho+9m3SbkGBf4MA9ca1lzkZfEOpA4A4=
 =7DAj
 -----END PGP PUBLIC KEY BLOCK-----
 </pre>
+
+<div align="center">
+
+*"The best time to plant a tree was 20 years ago. The second best time is now."*
+
+![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=58A6FF&style=flat-square&label=Profile+Views)
+
+</div>
