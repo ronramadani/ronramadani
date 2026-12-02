@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/hacker-mascot.gif" alt="hacker mascot" width="220" />
+
 # Ron Ramadani
 
 **Offensive Security Researcher | Bug Bounty Hunter**
