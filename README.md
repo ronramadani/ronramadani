@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/oFvFtrhrmIFFe/giphy.gif" alt="Mr Robot" width="220" />
+<img src="assets/mr-robot-transparent.gif" alt="Mr Robot" width="220" />
 
 # Ron Ramadani
 
