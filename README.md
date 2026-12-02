@@ -199,7 +199,9 @@ u4xKHAgQBKfSkPAaxbqy6kc38BpxapaOHQ4=
 
 <div align="center">
 
-*"The best time to plant a tree was 20 years ago. The second best time is now."*
+*"The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room with armed guards, and even then I have my doubts."*
+
+— Gene Spafford
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=58A6FF&style=flat-square&label=Profile+Views)
 
