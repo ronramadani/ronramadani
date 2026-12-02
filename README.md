@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/white-hat-hacker.gif" alt="white hat hacker" width="220" />
+<img src="https://media.giphy.com/media/oFvFtrhrmIFFe/giphy.gif" alt="Mr Robot" width="220" />
 
 # Ron Ramadani
 
