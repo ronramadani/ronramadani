@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hacker-mascot.gif" alt="hacker mascot" width="220" />
+<img src="assets/white-hat-hacker.gif" alt="white hat hacker" width="220" />
 
 # Ron Ramadani
 
