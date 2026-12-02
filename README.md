@@ -4,7 +4,7 @@
 
 # Ron Ramadani
 
-**Offensive Security Researcher | Bug Bounty Hunter**
+**Security Researcher | Bug Bounty Hunter**
 
 [![Location](https://img.shields.io/badge/Kosovo-Pristina-blue?style=flat-square&logo=googlemaps&logoColor=white)](https://en.wikipedia.org/wiki/Pristina)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-494649?style=flat-square&logo=hackerone&logoColor=white)](https://hackerone.com/cryptography)
@@ -12,7 +12,7 @@
 
 ```
 root@ronramadani:~# whoami
-> Offensive Security Researcher
+> Security Researcher
 
 root@ronramadani:~# cat /etc/motto
 > All computers are broken, in one way or another. I just like finding out how.
