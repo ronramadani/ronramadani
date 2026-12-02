@@ -7,7 +7,13 @@
 [![Location](https://img.shields.io/badge/Kosovo-Pristina-blue?style=flat-square&logo=googlemaps&logoColor=white)](https://en.wikipedia.org/wiki/Pristina)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-494649?style=flat-square&logo=hackerone&logoColor=white)](https://hackerone.com/cryptography)
 
-<img src="assets/badges/terminal-kali.png" alt="root@ronramadani terminal" width="740" />
+```
+root@ronramadani:~# whoami
+> Offensive Security Researcher
+
+root@ronramadani:~# cat /etc/motto
+> All computers are broken, in one way or another. I just like finding out how.
+```
 
 </div>
 
