@@ -105,10 +105,10 @@ I think like an attacker and report like an engineer.
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| **security-homelab** | Purple team home lab — attack simulation, SIEM detection, and forensic analysis | `Wazuh` `Suricata` `Docker` |
-| **security-scripts** | Python & Bash automation for recon, enumeration, and vulnerability analysis | `Python` `Bash` |
-| **ctf-writeups** | Detailed CTF solutions from HackTheBox, TryHackMe, and competitions | `Markdown` |
-| **bug-bounty-toolkit** | Custom recon and automation tools for bug bounty hunting | `Python` `Bash` |
+| [**security-homelab**](https://github.com/ronramadani/security-homelab) | Purple team home lab — attack simulation, SIEM detection, and forensic analysis | `Wazuh` `Suricata` `Docker` |
+| [**security-scripts**](https://github.com/ronramadani/security-scripts) | Python & Bash automation for recon, enumeration, and vulnerability analysis | `Python` `Bash` |
+| [**ctf-writeups**](https://github.com/ronramadani/ctf-writeups) | Detailed CTF solutions from HackTheBox, TryHackMe, and competitions | `Markdown` |
+| [**bug-bounty-toolkit**](https://github.com/ronramadani/bug-bounty-toolkit) | Custom recon and automation tools for bug bounty hunting | `Python` `Bash` |
 
 ---
 
