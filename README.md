@@ -40,13 +40,14 @@ I think like an attacker and report like an engineer.
 
 <a href="https://www.credly.com/badges/a38c1e90-c552-4d36-b817-8b012fa3d03a/public_url"><img src="assets/certs/ocfa.png" alt="OPSWAT Cybersecurity Fundamentals Associate (OCFA)" width="100" height="100" /></a>
 <a href="https://www.credly.com/badges/15f7639d-2160-48af-b767-99df5f2d4b5d/public_url"><img src="assets/certs/icip.png" alt="OPSWAT Introduction to Critical Infrastructure Protection (ICIP)" width="100" height="100" /></a>
+<a href="https://www.credly.com/badges/f71f9e57-1de1-4552-88f7-e13cb0cf80d2/public_url"><img src="assets/certs/fortinet-sp1.png" alt="Fortinet Cybersecurity and Cloud Fundamentals 1.0" width="100" height="100" /></a>
 <br /><br />
 
 | Status | Certification | Issuer |
 |--------|---------------|--------|
 | `Completed` | OPSWAT Cybersecurity Fundamentals Associate (OCFA) | OPSWAT |
 | `Completed` | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
-| `In Progress` | NSE 1 - SP | Fortinet |
+| `Completed` | Fortinet Cybersecurity and Cloud Fundamentals 1.0 (NSE 1 - SP) | Fortinet |
 | `In Progress` | Shell Scripting Using Bash | The Linux Foundation |
 | `In Progress` | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
 
@@ -153,7 +154,6 @@ I think like an attacker and report like an engineer.
 ## Current Focus
 
 - Building a comprehensive **security home lab** with Wazuh SIEM + Suricata IDS
-- Completing **Fortinet NSE 1 - SP**
 - Completing **Shell Scripting Using Bash** (The Linux Foundation)
 - Practicing **web application hacking** on PortSwigger Academy
 - Documenting everything — every lab, every machine, every finding
