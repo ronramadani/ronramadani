@@ -9,6 +9,7 @@
 [![Location](https://img.shields.io/badge/Kosovo-Pristina-blue?style=flat-square&logo=googlemaps&logoColor=white)](https://en.wikipedia.org/wiki/Pristina)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-494649?style=flat-square&logo=hackerone&logoColor=white)](https://hackerone.com/cryptography)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Profile-494649?style=flat-square&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/cryptography)
+[![Intigriti](https://img.shields.io/badge/Intigriti-Profile-494649?style=flat-square&logo=intigriti&logoColor=white)](https://app.intigriti.com/profile/cryptography)
 
 </div>
 
