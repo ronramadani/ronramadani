@@ -39,13 +39,25 @@ I think like an attacker and report like an engineer.
 
 ## Certifications & Training
 
+<div align="center">
+
 ### Hall of Fame
 
 <a href="https://www.credly.com/badges/a38c1e90-c552-4d36-b817-8b012fa3d03a/public_url"><img src="assets/certs/ocfa.png" alt="OPSWAT Cybersecurity Fundamentals Associate (OCFA)" width="100" height="100" /></a>
+&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/15f7639d-2160-48af-b767-99df5f2d4b5d/public_url"><img src="assets/certs/icip.png" alt="OPSWAT Introduction to Critical Infrastructure Protection (ICIP)" width="100" height="100" /></a>
+&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/46884f5c-f0ce-47b9-bf63-782592cd25c7/public_url"><img src="assets/certs/fortinet-nse1.png" alt="Fortinet NSE 1 Certified in Cybersecurity" width="100" height="100" /></a>
+&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/f71f9e57-1de1-4552-88f7-e13cb0cf80d2/public_url"><img src="assets/certs/fortinet-sp1.png" alt="Fortinet Cybersecurity and Cloud Fundamentals 1.0" width="100" height="100" /></a>
-<br /><br />
+
+<br />
+
+<img src="https://img.shields.io/badge/%E2%80%94-Progress%20Track-%2358A6FF?style=flat-square&labelColor=0d1117&color=58A6FF" alt="Progress Track" />
+
+</div>
+
+<br />
 
 | Status | Certification | Issuer |
 |--------|---------------|--------|
@@ -53,6 +65,7 @@ I think like an attacker and report like an engineer.
 | `Completed` | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
 | `Completed` | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
 | `Completed` | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
+| `In Progress` | Fortinet NSE 2 Network Security Associate | Fortinet |
 | `In Progress` | Shell Scripting Using Bash | The Linux Foundation |
 | `In Progress` | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
 
