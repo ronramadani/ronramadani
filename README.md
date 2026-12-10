@@ -55,9 +55,9 @@ I think like an attacker and report like an engineer.
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/%E2%80%94-Progress%20Track-%2358A6FF?style=flat-square&labelColor=0d1117&color=58A6FF" alt="Progress Track" />
+<img src="assets/certs/progress-rule.svg" alt="" width="520" />
 
-<br /><br />
+<br />
 
 | Status | Certification | Issuer |
 |:------:|:-------------:|:------:|

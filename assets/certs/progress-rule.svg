@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="32" viewBox="0 0 520 32" role="img" aria-label="Progress">
+  <title>Progress</title>
+  <line x1="0" y1="16" x2="196" y2="16" stroke="#30363d" stroke-width="1"/>
+  <circle cx="196" cy="16" r="2" fill="#58A6FF"/>
+  <text x="260" y="20" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">progress</text>
+  <circle cx="324" cy="16" r="2" fill="#58A6FF"/>
+  <line x1="324" y1="16" x2="520" y2="16" stroke="#30363d" stroke-width="1"/>
+</svg>
