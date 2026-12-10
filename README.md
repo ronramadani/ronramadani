@@ -15,15 +15,12 @@
 
 </div>
 
-<div align="center">
+<pre align="center"><code>root@ronramadani:~# whoami
+&gt; Security Researcher
 
-`root@ronramadani:~# whoami`<br>
-`> Security Researcher`<br>
-<br>
-`root@ronramadani:~# cat /etc/motto`<br>
-`> All computers are broken, in one way or another. I just like finding out how.`
-
-</div>
+root@ronramadani:~# cat /etc/motto
+&gt; All computers are broken, in one way or another. I just like finding out how.
+</code></pre>
 
 <div align="center">
 
@@ -41,7 +38,7 @@ I work across web applications, reverse engineering and network traffic, moving 
 
 Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. I stay on the attack: a web request, a binary, or a packet capture, followed until a small mistake becomes a real break.
 
-<p align="center"><img src="assets/theme/attacker-line.svg" width="420" alt="I think like an attacker and report like an engineer."></p>
+<p align="center"><img src="assets/theme/attacker-line.svg" width="360" alt="I think like an attacker and report like an engineer."></p>
 
 <img src="assets/theme/rule.svg" width="100%" alt="" />
 
