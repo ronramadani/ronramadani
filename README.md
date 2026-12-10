@@ -134,10 +134,15 @@ I think like an attacker and report like an engineer.
 
 ## Current Focus
 
-- Building a comprehensive **security home lab** with Wazuh SIEM + Suricata IDS
-- Completing **Shell Scripting Using Bash** (The Linux Foundation)
-- Practicing **web application hacking** on PortSwigger Academy
-- Documenting everything — every lab, every machine, every finding
+- Hunting on **HackerOne**, **Bugcrowd**, and **Intigriti** as **cryptography** — web apps first, then whatever the program actually exposes
+- Mapping a target before touching it: subdomains, parameters, auth flows, and the small checks that were forgotten
+- Working **PortSwigger Academy** in parallel, then taking the same bug classes onto live programs instead of leaving them in the labs
+- Finishing **Cisco Introduction to Cybersecurity**, with **Fortinet NSE 2** and **CompTIA Security+** next in line
+- Studying **Shell Scripting Using Bash** (The Linux Foundation) and **Python Developer Associate** (DataCamp) so recon and enumeration stop being manual
+- Writing small **Python** and **Bash** helpers for the repetitive steps: host probing, URL collection, header diffs, and notes that stay searchable
+- Pulling malware and binaries apart in **Zero2Automated** with **Ghidra** and **x64dbg** — what the sample checks, what it skips, and how it fails
+- Living in **Burp Suite**, **Caido**, **Fiddler**, and **mitmproxy** until the interesting request is obvious
+- Writing every lab, machine, and finding the same way: exact reproduction steps, honest impact, and a fix a developer can ship
 
 ---
 
