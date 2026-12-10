@@ -27,9 +27,17 @@ root@ronramadani:~# cat /etc/motto
 
 </div>
 
----
+<div align="center">
 
-## About
+[`01` about](#about) &nbsp;&nbsp; [`02` certs](#certs) &nbsp;&nbsp; [`03` arsenal](#arsenal) &nbsp;&nbsp; [`04` focus](#focus) &nbsp;&nbsp; [`05` contact](#contact)
+
+</div>
+
+<img src="assets/theme/rule.svg" width="100%" alt="" />
+
+<a id="about"></a>
+
+## `01` About
 
 I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
 
@@ -37,9 +45,11 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 > I think like an attacker and report like an engineer.
 
----
+<img src="assets/theme/rule.svg" width="100%" alt="" />
 
-## Certifications & Training
+<a id="certs"></a>
+
+## `02` Certifications & Training
 
 <div align="center">
 
@@ -63,22 +73,24 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 | Status | Certification | Issuer |
 |:------:|:-------------:|:------:|
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | OPSWAT Cybersecurity Fundamentals Associate (OCFA) | OPSWAT |
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Introduction to Cybersecurity | Cisco |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Fortinet NSE 2 Network Security Associate | Fortinet |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Shell Scripting Using Bash | The Linux Foundation |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Python Developer Associate | DataCamp |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | CompTIA Security+ | CompTIA |
+| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | OPSWAT Cybersecurity Fundamentals Associate (OCFA) | OPSWAT |
+| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
+| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
+| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Introduction to Cybersecurity | Cisco |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Fortinet NSE 2 Network Security Associate | Fortinet |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Shell Scripting Using Bash | The Linux Foundation |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Python Developer Associate | DataCamp |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | CompTIA Security+ | CompTIA |
 
 </div>
 
----
+<img src="assets/theme/rule.svg" width="100%" alt="" />
 
-## Technical Arsenal
+<a id="arsenal"></a>
+
+## `03` Technical Arsenal
 
 <div align="center">
 
@@ -132,9 +144,11 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 </div>
 
----
+<img src="assets/theme/rule.svg" width="100%" alt="" />
 
-## Current Focus
+<a id="focus"></a>
+
+## `04` Current Focus
 
 ### Hunting
 
@@ -154,9 +168,11 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 - Living in **Burp Suite**, **Caido**, **Fiddler**, and **mitmproxy** until the interesting request is obvious
 - Writing every lab, machine, and finding the same way: exact reproduction steps, honest impact, and a fix a developer can ship
 
----
+<img src="assets/theme/rule.svg" width="100%" alt="" />
 
-## Reach Out
+<a id="contact"></a>
+
+## `05` Reach Out
 
 If you want to reach out securely, use the key below.
 
