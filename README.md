@@ -157,7 +157,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 - Finishing **Cisco Introduction to Cybersecurity**, with **Fortinet NSE 2** and **CompTIA Security+** next in line
 - Studying **Shell Scripting Using Bash** (The Linux Foundation) and **Python Developer Associate** (DataCamp) so recon and enumeration stop being manual
 
-<p align="center"><strong>Craft</strong><br><img src="assets/theme/title-line.svg" width="47" height="2" alt=""></p>
+<p align="center"><strong>Craft</strong><br><img src="assets/theme/title-line.svg" width="37" height="2" alt=""></p>
 
 - Writing small **Python** and **Bash** helpers for the repetitive steps: host probing, URL collection, header diffs, and notes that stay searchable
 - Pulling malware and binaries apart in **Zero2Automated** with **Ghidra** and **x64dbg** — what the sample checks, what it skips, and how it fails
