@@ -15,12 +15,16 @@
 
 </div>
 
-<pre align="center"><code>root@ronramadani:~# whoami
+<div align="center">
+
+<pre><code>root@ronramadani:~# whoami
 &gt; Security Researcher
 
 root@ronramadani:~# cat /etc/motto
 &gt; All computers are broken, in one way or another. I just like finding out how.
 </code></pre>
+
+</div>
 
 <div align="center">
 
