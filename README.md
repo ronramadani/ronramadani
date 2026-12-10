@@ -37,7 +37,7 @@ root@ronramadani:~# cat /etc/motto
 
 <a id="about"></a>
 
-<h2 align="center">About</h2>
+<h3 align="center">About</h3>
 
 I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
 
@@ -49,11 +49,11 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="certs"></a>
 
-<h2 align="center">Certifications & Training</h2>
+<h3 align="center">Certifications & Training</h3>
 
 <div align="center">
 
-### Hall of Fame
+**Hall of Fame**
 
 <br />
 
@@ -66,10 +66,6 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 <a href="https://www.credly.com/badges/f71f9e57-1de1-4552-88f7-e13cb0cf80d2/public_url"><img src="assets/certs/fortinet-sp1.png" alt="Fortinet Cybersecurity and Cloud Fundamentals 1.0" width="100" height="100" /></a>
 
 <br /><br />
-
-<img src="assets/certs/progress-rule.svg" alt="" width="520" />
-
-<br />
 
 | Status | Certification | Issuer |
 |:------:|:-------------:|:------:|
@@ -90,7 +86,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="arsenal"></a>
 
-<h2 align="center">Technical Arsenal</h2>
+<h3 align="center">Technical Arsenal</h3>
 
 <div align="center">
 
@@ -148,20 +144,20 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="focus"></a>
 
-<h2 align="center">Current Focus</h2>
+<h3 align="center">Current Focus</h3>
 
-<h3 align="center">Hunting</h3>
+<p align="center"><strong>Hunting</strong></p>
 
 - Hunting on **HackerOne**, **Bugcrowd**, and **Intigriti** as **cryptography** — web apps first, then whatever the program actually exposes
 - Mapping a target before touching it: subdomains, parameters, auth flows, and the small checks that were forgotten
 - Working **PortSwigger Academy** in parallel, then taking the same bug classes onto live programs instead of leaving them in the labs
 
-<h3 align="center">Study</h3>
+<p align="center"><strong>Study</strong></p>
 
 - Finishing **Cisco Introduction to Cybersecurity**, with **Fortinet NSE 2** and **CompTIA Security+** next in line
 - Studying **Shell Scripting Using Bash** (The Linux Foundation) and **Python Developer Associate** (DataCamp) so recon and enumeration stop being manual
 
-<h3 align="center">Craft</h3>
+<p align="center"><strong>Craft</strong></p>
 
 - Writing small **Python** and **Bash** helpers for the repetitive steps: host probing, URL collection, header diffs, and notes that stay searchable
 - Pulling malware and binaries apart in **Zero2Automated** with **Ghidra** and **x64dbg** — what the sample checks, what it skips, and how it fails
@@ -172,7 +168,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="contact"></a>
 
-<h2 align="center">Reach Out</h2>
+<h3 align="center">Reach Out</h3>
 
 If you want to reach out securely, use the key below.
 
