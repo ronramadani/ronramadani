@@ -69,6 +69,8 @@ I think like an attacker and report like an engineer.
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Shell Scripting Using Bash | The Linux Foundation |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Python Developer Associate | DataCamp |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Introduction to Cybersecurity | Cisco |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | CompTIA Security+ | CompTIA |
 
 </div>
 
