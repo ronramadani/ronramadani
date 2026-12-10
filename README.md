@@ -15,15 +15,13 @@
 
 </div>
 
-<div align="left">
+<div align="center">
 
-```
-root@ronramadani:~# whoami
-> Security Researcher
-
-root@ronramadani:~# cat /etc/motto
-> All computers are broken, in one way or another. I just like finding out how.
-```
+`root@ronramadani:~# whoami`<br>
+`> Security Researcher`<br>
+<br>
+`root@ronramadani:~# cat /etc/motto`<br>
+`> All computers are broken, in one way or another. I just like finding out how.`
 
 </div>
 
@@ -43,7 +41,7 @@ I work across web applications, reverse engineering and network traffic, moving 
 
 Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. I stay on the attack: a web request, a binary, or a packet capture, followed until a small mistake becomes a real break.
 
-<p align="center"><em>I think like an attacker and report like an engineer.</em></p>
+<p align="center"><img src="assets/theme/attacker-line.svg" width="420" alt="I think like an attacker and report like an engineer."></p>
 
 <img src="assets/theme/rule.svg" width="100%" alt="" />
 
@@ -170,6 +168,8 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <h3 align="center">Reach Out<br><img src="assets/theme/title-line.svg" width="98" height="2" alt=""></h3>
 
+<div align="center">
+
 If you want to reach out securely, use the key below.
 
 `8AE1 B1E1 866F 22DA 8CA3 72DB F6C3 DBEA 0BDF BA92`
@@ -198,6 +198,8 @@ u4xKHAgQBKfSkPAaxbqy6kc38BpxapaOHQ4=
 </pre>
 
 </details>
+
+</div>
 
 <div align="center">
 
