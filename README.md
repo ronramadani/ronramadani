@@ -6,8 +6,6 @@
 
 **Security Researcher | Bug Bounty Hunter**
 
-<br />
-
 [![Location](https://img.shields.io/badge/Kosovo-Pristina-21262d?style=flat&logo=googlemaps&logoColor=58A6FF)](https://en.wikipedia.org/wiki/Pristina)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-21262d?style=flat&logo=hackerone&logoColor=white)](https://hackerone.com/cryptography)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Profile-21262d?style=flat&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/cryptography)
@@ -32,7 +30,7 @@ root@ronramadani:~# cat /etc/motto
 
 </div>
 
-<img src="assets/theme/rule.svg" width="100%" alt="" />
+<img src="assets/theme/rule.svg" width="100%" height="8" alt="" />
 
 <a id="about"></a>
 
@@ -44,7 +42,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <p align="center"><img src="assets/theme/attacker-line.svg" width="360" alt="I think like an attacker and report like an engineer."></p>
 
-<img src="assets/theme/rule.svg" width="100%" alt="" />
+<img src="assets/theme/rule.svg" width="100%" height="8" alt="" />
 
 <a id="certs"></a>
 
@@ -68,20 +66,20 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 | Status | Certification | Issuer |
 |:------:|:-------------:|:------:|
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | OPSWAT Cybersecurity Fundamentals Associate (OCFA) | OPSWAT |
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
-| ![Completed](https://img.shields.io/badge/Completed-238636?style=flat) | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Introduction to Cybersecurity | Cisco |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Fortinet NSE 2 Network Security Associate | Fortinet |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Shell Scripting Using Bash | The Linux Foundation |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | Python Developer Associate | DataCamp |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat) | CompTIA Security+ | CompTIA |
+| ![Completed](assets/theme/status-completed.svg) | OPSWAT Cybersecurity Fundamentals Associate (OCFA) | OPSWAT |
+| ![Completed](assets/theme/status-completed.svg) | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
+| ![Completed](assets/theme/status-completed.svg) | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
+| ![Completed](assets/theme/status-completed.svg) | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
+| ![In Progress](assets/theme/status-progress.svg) | Introduction to Cybersecurity | Cisco |
+| ![In Progress](assets/theme/status-progress.svg) | Fortinet NSE 2 Network Security Associate | Fortinet |
+| ![In Progress](assets/theme/status-progress.svg) | Shell Scripting Using Bash | The Linux Foundation |
+| ![In Progress](assets/theme/status-progress.svg) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
+| ![In Progress](assets/theme/status-progress.svg) | Python Developer Associate | DataCamp |
+| ![In Progress](assets/theme/status-progress.svg) | CompTIA Security+ | CompTIA |
 
 </div>
 
-<img src="assets/theme/rule.svg" width="100%" alt="" />
+<img src="assets/theme/rule.svg" width="100%" height="8" alt="" />
 
 <a id="arsenal"></a>
 
@@ -139,7 +137,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 </div>
 
-<img src="assets/theme/rule.svg" width="100%" alt="" />
+<img src="assets/theme/rule.svg" width="100%" height="8" alt="" />
 
 <a id="focus"></a>
 
@@ -163,7 +161,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 - Living in **Burp Suite**, **Caido**, **Fiddler**, and **mitmproxy** until the interesting request is obvious
 - Writing every lab, machine, and finding the same way: exact reproduction steps, honest impact, and a fix a developer can ship
 
-<img src="assets/theme/rule.svg" width="100%" alt="" />
+<img src="assets/theme/rule.svg" width="100%" height="8" alt="" />
 
 <a id="contact"></a>
 
@@ -177,6 +175,8 @@ If you want to reach out securely, use the key below.
 
 <details>
 <summary>GPG public key</summary>
+
+<div align="left">
 
 <pre>
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -198,6 +198,8 @@ u4xKHAgQBKfSkPAaxbqy6kc38BpxapaOHQ4=
 -----END PGP PUBLIC KEY BLOCK-----
 </pre>
 
+</div>
+
 </details>
 
 </div>
@@ -212,6 +214,6 @@ u4xKHAgQBKfSkPAaxbqy6kc38BpxapaOHQ4=
 
 <br />
 
-![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=58A6FF&style=flat&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=ronramadani&color=8b949e&style=flat&label=Profile+Views)
 
 </div>
