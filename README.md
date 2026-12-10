@@ -65,11 +65,11 @@ I think like an attacker and report like an engineer.
 | ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
 | ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
 | ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Introduction to Cybersecurity | Cisco |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Fortinet NSE 2 Network Security Associate | Fortinet |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Shell Scripting Using Bash | The Linux Foundation |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Python Developer Associate | DataCamp |
-| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Introduction to Cybersecurity | Cisco |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | CompTIA Security+ | CompTIA |
 
 </div>
