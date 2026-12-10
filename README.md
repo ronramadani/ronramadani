@@ -43,7 +43,7 @@ I work across web applications, reverse engineering and network traffic, moving 
 
 Every finding ends with clear reproduction steps, honest impact and a fix a developer can actually ship. I stay on the attack: a web request, a binary, or a packet capture, followed until a small mistake becomes a real break.
 
-> I think like an attacker and report like an engineer.
+<p align="center"><em>I think like an attacker and report like an engineer.</em></p>
 
 <img src="assets/theme/rule.svg" width="100%" alt="" />
 
@@ -53,7 +53,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <div align="center">
 
-**Hall of Fame**<br><img src="assets/theme/title-line.svg" width="96" height="2" alt="">
+**Hall of Fame**
 
 <br />
 
@@ -146,18 +146,18 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <h3 align="center">Current Focus<br><img src="assets/theme/title-line.svg" width="130" height="2" alt=""></h3>
 
-<p align="center"><strong>Hunting</strong><br><img src="assets/theme/title-line.svg" width="63" height="2" alt=""></p>
+<p align="center"><strong>Hunting</strong></p>
 
 - Hunting on **HackerOne**, **Bugcrowd**, and **Intigriti** as **cryptography** — web apps first, then whatever the program actually exposes
 - Mapping a target before touching it: subdomains, parameters, auth flows, and the small checks that were forgotten
 - Working **PortSwigger Academy** in parallel, then taking the same bug classes onto live programs instead of leaving them in the labs
 
-<p align="center"><strong>Study</strong><br><img src="assets/theme/title-line.svg" width="44" height="2" alt=""></p>
+<p align="center"><strong>Study</strong></p>
 
 - Finishing **Cisco Introduction to Cybersecurity**, with **Fortinet NSE 2** and **CompTIA Security+** next in line
 - Studying **Shell Scripting Using Bash** (The Linux Foundation) and **Python Developer Associate** (DataCamp) so recon and enumeration stop being manual
 
-<p align="center"><strong>Craft</strong><br><img src="assets/theme/title-line.svg" width="37" height="2" alt=""></p>
+<p align="center"><strong>Craft</strong></p>
 
 - Writing small **Python** and **Bash** helpers for the repetitive steps: host probing, URL collection, header diffs, and notes that stay searchable
 - Pulling malware and binaries apart in **Zero2Automated** with **Ghidra** and **x64dbg** — what the sample checks, what it skips, and how it fails
