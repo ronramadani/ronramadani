@@ -29,7 +29,7 @@ root@ronramadani:~# cat /etc/motto
 
 <div align="center">
 
-[`01` about](#about) &nbsp;&nbsp; [`02` certs](#certs) &nbsp;&nbsp; [`03` arsenal](#arsenal) &nbsp;&nbsp; [`04` focus](#focus) &nbsp;&nbsp; [`05` contact](#contact)
+[about](#about) &nbsp;&nbsp;·&nbsp;&nbsp; [certifications](#certs) &nbsp;&nbsp;·&nbsp;&nbsp; [arsenal](#arsenal) &nbsp;&nbsp;·&nbsp;&nbsp; [focus](#focus) &nbsp;&nbsp;·&nbsp;&nbsp; [contact](#contact)
 
 </div>
 
@@ -37,7 +37,7 @@ root@ronramadani:~# cat /etc/motto
 
 <a id="about"></a>
 
-## `01` About
+<h2 align="center">About</h2>
 
 I work across web applications, reverse engineering and network traffic, moving from Burp to Ghidra to Wireshark until the story makes sense. My method is simple: map the surface, intercept everything, read the code, and chain the small, forgettable mistakes into something that matters.
 
@@ -49,7 +49,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="certs"></a>
 
-## `02` Certifications & Training
+<h2 align="center">Certifications & Training</h2>
 
 <div align="center">
 
@@ -90,7 +90,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="arsenal"></a>
 
-## `03` Technical Arsenal
+<h2 align="center">Technical Arsenal</h2>
 
 <div align="center">
 
@@ -148,20 +148,20 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="focus"></a>
 
-## `04` Current Focus
+<h2 align="center">Current Focus</h2>
 
-### Hunting
+<h3 align="center">Hunting</h3>
 
 - Hunting on **HackerOne**, **Bugcrowd**, and **Intigriti** as **cryptography** — web apps first, then whatever the program actually exposes
 - Mapping a target before touching it: subdomains, parameters, auth flows, and the small checks that were forgotten
 - Working **PortSwigger Academy** in parallel, then taking the same bug classes onto live programs instead of leaving them in the labs
 
-### Study
+<h3 align="center">Study</h3>
 
 - Finishing **Cisco Introduction to Cybersecurity**, with **Fortinet NSE 2** and **CompTIA Security+** next in line
 - Studying **Shell Scripting Using Bash** (The Linux Foundation) and **Python Developer Associate** (DataCamp) so recon and enumeration stop being manual
 
-### Craft
+<h3 align="center">Craft</h3>
 
 - Writing small **Python** and **Bash** helpers for the repetitive steps: host probing, URL collection, header diffs, and notes that stay searchable
 - Pulling malware and binaries apart in **Zero2Automated** with **Ghidra** and **x64dbg** — what the sample checks, what it skips, and how it fails
@@ -172,7 +172,7 @@ Every finding ends with clear reproduction steps, honest impact and a fix a deve
 
 <a id="contact"></a>
 
-## `05` Reach Out
+<h2 align="center">Reach Out</h2>
 
 If you want to reach out securely, use the key below.
 
