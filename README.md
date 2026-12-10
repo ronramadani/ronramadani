@@ -43,6 +43,8 @@ I think like an attacker and report like an engineer.
 
 ### Hall of Fame
 
+<br />
+
 <a href="https://www.credly.com/badges/a38c1e90-c552-4d36-b817-8b012fa3d03a/public_url"><img src="assets/certs/ocfa.png" alt="OPSWAT Cybersecurity Fundamentals Associate (OCFA)" width="100" height="100" /></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/15f7639d-2160-48af-b767-99df5f2d4b5d/public_url"><img src="assets/certs/icip.png" alt="OPSWAT Introduction to Critical Infrastructure Protection (ICIP)" width="100" height="100" /></a>
@@ -66,6 +68,7 @@ I think like an attacker and report like an engineer.
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Fortinet NSE 2 Network Security Associate | Fortinet |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Shell Scripting Using Bash | The Linux Foundation |
 | ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
+| ![In Progress](https://img.shields.io/badge/In%20Progress-9A6700?style=flat-square) | Python Developer Associate | DataCamp |
 
 </div>
 
