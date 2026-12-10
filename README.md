@@ -26,7 +26,7 @@ root@ronramadani:~# cat /etc/motto
 
 <div align="center">
 
-[about](#about) &nbsp;&nbsp;·&nbsp;&nbsp; [certifications](#certs) &nbsp;&nbsp;·&nbsp;&nbsp; [arsenal](#arsenal) &nbsp;&nbsp;·&nbsp;&nbsp; [focus](#focus) &nbsp;&nbsp;·&nbsp;&nbsp; [contact](#contact)
+[About](#about) &nbsp;&nbsp;·&nbsp;&nbsp; [Certifications](#certs) &nbsp;&nbsp;·&nbsp;&nbsp; [Arsenal](#arsenal) &nbsp;&nbsp;·&nbsp;&nbsp; [Focus](#focus) &nbsp;&nbsp;·&nbsp;&nbsp; [Contact](#contact)
 
 </div>
 
