@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="36" viewBox="0 0 656 36" role="img" aria-label="Scope, surface, access, impact, report">
+  <g fill="#21262d" stroke="#30363d">
+    <rect x="0.5" y="5.5" width="111" height="25" rx="6"/>
+    <rect x="136.5" y="5.5" width="111" height="25" rx="6"/>
+    <rect x="272.5" y="5.5" width="111" height="25" rx="6"/>
+    <rect x="408.5" y="5.5" width="111" height="25" rx="6"/>
+    <rect x="544.5" y="5.5" width="111" height="25" rx="6"/>
+  </g>
+  <g fill="none" stroke="#58A6FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 13.5 L126 18 L120 22.5"/>
+    <path d="M256 13.5 L262 18 L256 22.5"/>
+    <path d="M392 13.5 L398 18 L392 22.5"/>
+    <path d="M528 13.5 L534 18 L528 22.5"/>
+  </g>
+  <g fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" dominant-baseline="central">
+    <text x="56" y="18">Scope</text>
+    <text x="192" y="18">Surface</text>
+    <text x="328" y="18">Access</text>
+    <text x="464" y="18">Impact</text>
+    <text x="600" y="18">Report</text>
+  </g>
+</svg>

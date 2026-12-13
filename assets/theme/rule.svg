@@ -8,5 +8,5 @@
     </linearGradient>
   </defs>
   <rect x="0" y="3" width="1000" height="2" fill="url(#rule)" shape-rendering="crispEdges"/>
-  <rect x="482" y="3" width="36" height="2" fill="#58A6FF" shape-rendering="crispEdges"/>
+  <polygon points="500,0.5 504,4 500,7.5 496,4" fill="#58A6FF"/>
 </svg>
