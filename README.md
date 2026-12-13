@@ -95,8 +95,7 @@ Reverse engineering and traffic analysis come in when a client, binary, or thick
 
 <div align="center">
 
-<p align="center"><img src="assets/theme/tier-regular.svg" height="22" alt="Use regularly"></p>
-
+<img src="assets/theme/tier-regular.svg" height="22" alt="Use regularly" /><br>
 **Exploitation & Offensive Tooling**<br>
 <img src="https://img.shields.io/badge/Nmap-0E83CD?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMS40IDEyQzMuNSA4LjEgNy4zIDUuNiAxMiA1LjZzOC41IDIuNSAxMC42IDYuNEMyMC41IDE1LjkgMTYuNyAxOC40IDEyIDE4LjRTMy41IDE1LjkgMS40IDEyem01LjQgMGE1LjIgNS4yIDAgMSAwIDEwLjQgMCA1LjIgNS4yIDAgMCAwLTEwLjQgMHoiLz48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMiA5LjJhMi45IDIuOSAwIDEgMCAwIDUuNyAyLjkgMi45IDAgMCAwIDAtNS43ek0xMS41IDEwLjNoMS4xdjEuMmgxLjJ2MS4xSDEyLjZ2MS4yaC0xLjFWMTIuNkgxMC4zdi0xLjFoMS4yVjEwLjN6Ii8%2BPC9zdmc%2B&logoColor=fff&style=flat" height="25" alt="Nmap" />
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?logo=burpsuite&logoColor=fff&style=flat" height="25" alt="Burp Suite" />
@@ -121,11 +120,8 @@ Reverse engineering and traffic analysis come in when a client, binary, or thick
 <img src="https://img.shields.io/badge/Windows-0078D6?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMCwwSDExLjM3N1YxMS4zNzJIMFpNMTIuNjIzLDBIMjRWMTEuMzcySDEyLjYyM1pNMCwxMi42MjNIMTEuMzc3VjI0SDBabTEyLjYyMywwSDI0VjI0SDEyLjYyMyIvPjwvc3ZnPg%3D%3D&logoColor=fff&style=flat" height="25" alt="Windows" />
 <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=flat" height="25" alt="Docker" />
 <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=flat" height="25" alt="Git" />
-
 <br><img src="assets/badges/gap-h28.png" width="1" height="28" alt="">
-
-<p align="center"><img src="assets/theme/tier-learning.svg" height="22" alt="Learning"></p>
-
+<img src="assets/theme/tier-learning.svg" height="22" alt="Learning" /><br>
 **Exploitation & Offensive Tooling**<br>
 <img src="https://img.shields.io/badge/ffuf-111111?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMuNSA1LjJoMTd2Mi4yaC0xN1Y1LjJ6bTAgNS43aDEyLjJ2Mi4ySDMuNXYtMi4yem0wIDUuN2g3LjR2Mi4ySDMuNXYtMi4yeiIvPjxjaXJjbGUgY3g9IjE4LjIiIGN5PSIxNy4yIiByPSIyLjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4%3D&logoColor=fff&style=flat" height="25" alt="ffuf" />
 <img src="https://img.shields.io/badge/Nuclei-E11D48?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNyI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMi4xIiBmaWxsPSIjZmZmIiBzdHJva2U9Im5vbmUiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjguMiIgcnk9IjMuMSIgdHJhbnNmb3JtPSJyb3RhdGUoNjAgMTIgMTIpIi8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI4LjIiIHJ5PSIzLjEiIHRyYW5zZm9ybT0icm90YXRlKC02MCAxMiAxMikiLz48L3N2Zz4%3D&logoColor=fff&style=flat" height="25" alt="Nuclei" />
@@ -142,11 +138,8 @@ Reverse engineering and traffic analysis come in when a client, binary, or thick
 <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=000&style=flat" height="25" alt="C" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=flat" height="25" alt="TypeScript" />
 <img src="https://img.shields.io/badge/C%20Sharp-239120?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMS4xOTQgNy41NDN2OC45MTNjMCAxLjEwMy41ODggMi4xMjIgMS41NDQgMi42NzRsNy43MTggNC40NTZhMy4wODYgMy4wODYgMCAwIDAgMy4wODggMGw3LjcxOC00LjQ1NmEzLjA4NyAzLjA4NyAwIDAgMCAxLjU0NC0yLjY3NFY3LjU0M2EzLjA4NCAzLjA4NCAwIDAgMC0xLjU0NC0yLjY3M0wxMy41NDQuNDE0YTMuMDg2IDMuMDg2IDAgMCAwLTMuMDg4IDBMMi43MzggNC44N2EzLjA4NSAzLjA4NSAwIDAgMC0xLjU0NCAyLjY3M1ptNS40MDMgMi45MTR2My4wODdhLjc3Ljc3IDAgMCAwIC43NzIuNzcyLjc3My43NzMgMCAwIDAgLjc3Mi0uNzcyLjc3My43NzMgMCAwIDEgMS4zMTctLjU0Ni43NzUuNzc1IDAgMCAxIC4yMjYuNTQ2IDIuMzE0IDIuMzE0IDAgMSAxLTQuNjMxIDB2LTMuMDg3YzAtLjYxNS4yNDQtMS4yMDMuNjc5LTEuNjM3YTIuMzEyIDIuMzEyIDAgMCAxIDMuMjc0IDBjLjQzNC40MzQuNjc4IDEuMDIzLjY3OCAxLjYzN2EuNzY5Ljc2OSAwIDAgMS0uMjI2LjU0NS43NjcuNzY3IDAgMCAxLTEuMDkxIDAgLjc3Ljc3IDAgMCAxLS4yMjYtLjU0NS43Ny43NyAwIDAgMC0uNzcyLS43NzIuNzcxLjc3MSAwIDAgMC0uNzcyLjc3MlptMTIuMzUgMy4wODdhLjc3Ljc3IDAgMCAxLS43NzIuNzcyaC0uNzcydi43NzJhLjc3My43NzMgMCAwIDEtMS41NDQgMHYtLjc3MmgtMS41NDR2Ljc3MmEuNzczLjc3MyAwIDAgMS0xLjMxNy41NDYuNzc1Ljc3NSAwIDAgMS0uMjI2LS41NDZ2LS43NzJIMTJhLjc3MS43NzEgMCAxIDEgMC0xLjU0NGguNzcydi0xLjU0M0gxMmEuNzcuNzcgMCAxIDEgMC0xLjU0NGguNzcydi0uNzcyYS43NzMuNzczIDAgMCAxIDEuMzE3LS41NDYuNzc1Ljc3NSAwIDAgMSAuMjI2LjU0NnYuNzcyaDEuNTQ0di0uNzcyYS43NzMuNzczIDAgMCAxIDEuNTQ0IDB2Ljc3MmguNzcyYS43NzIuNzcyIDAgMCAxIDAgMS41NDRoLS43NzJ2MS41NDNoLjc3MmEuNzc2Ljc3NiAwIDAgMSAuNzcyLjc3MlptLTMuMDg4LTIuMzE1aC0xLjU0NHYxLjU0M2gxLjU0NHYtMS41NDNaIi8%2BPC9zdmc%2B&logoColor=fff&style=flat" height="25" alt="C#" />
-
 <br><img src="assets/badges/gap-h28.png" width="1" height="28" alt="">
-
-<p align="center"><img src="assets/theme/tier-familiar.svg" height="22" alt="Familiar with"></p>
-
+<img src="assets/theme/tier-familiar.svg" height="22" alt="Familiar with" /><br>
 **Languages & Scripting**<br>
 <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff&style=flat" height="25" alt="Go" />
 <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=fff&style=flat" height="25" alt="Rust" />
