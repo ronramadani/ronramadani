@@ -15,7 +15,12 @@
 
 <div align="center">
 
-<img src="assets/theme/terminal.svg" width="100%" alt="root@root:~# whoami. Security Researcher. root@root:~# cat /etc/motto. All computers are broken, in one way or another. I just like finding out how.">
+<pre><code>root@root:~# whoami
+&gt; Security Researcher
+
+root@root:~# cat /etc/motto
+&gt; All computers are broken, in one way or another. I just like finding out how.
+</code></pre>
 
 </div>
 
