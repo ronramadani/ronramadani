@@ -15,10 +15,10 @@
 
 <div align="center">
 
-<pre><code>root@ronramadani:~# whoami
+<pre><code>root@root:~# whoami
 &gt; Security Researcher
 
-root@ronramadani:~# cat /etc/motto
+root@root:~# cat /etc/motto
 &gt; All computers are broken, in one way or another. I just like finding out how.
 </code></pre>
 
