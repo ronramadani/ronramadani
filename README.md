@@ -15,13 +15,12 @@
 
 <div align="center">
 
-```ansi
-[38;2;0;255;0;48;2;0;0;0m                                                    root@root:~# whoami                                                    [0m
-[38;2;0;255;0;48;2;0;0;0m                                                   > Security Researcher                                                   [0m
-[38;2;0;0;0;48;2;0;0;0m                                                             .                                                             [0m
-[38;2;0;255;0;48;2;0;0;0m                                                root@root:~# cat /etc/motto                                                [0m
-[38;2;0;255;0;48;2;0;0;0m                      > All computers are broken, in one way or another. I just like finding out how.                      [0m
-```
+<pre><code>root@root:~# whoami
+&gt; Security Researcher
+
+root@root:~# cat /etc/motto
+&gt; All computers are broken, in one way or another. I just like finding out how.
+</code></pre>
 
 </div>
 
