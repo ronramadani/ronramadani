@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="188" viewBox="0 0 1200 188" role="img" aria-label="root@root terminal">
-  <rect width="1200" height="188" rx="6" fill="#000000"/>
-  <g fill="#00FF00" font-family="Consolas, Courier New, monospace" font-size="20" text-anchor="middle">
-    <text x="600" y="52">root@root:~# whoami</text>
-    <text x="600" y="78">&gt; Security Researcher</text>
-    <text x="600" y="130">root@root:~# cat /etc/motto</text>
-    <text x="600" y="156">&gt; All computers are broken, in one way or another. I just like finding out how.</text>
-  </g>
-</svg>
