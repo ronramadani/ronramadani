@@ -65,6 +65,8 @@ Reverse engineering and traffic analysis come in when a client, binary, or thick
 <a href="https://www.credly.com/badges/46884f5c-f0ce-47b9-bf63-782592cd25c7/public_url"><img src="assets/certs/fortinet-nse1.png" alt="Fortinet NSE 1 Certified in Cybersecurity" width="100" height="100" /></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/f71f9e57-1de1-4552-88f7-e13cb0cf80d2/public_url"><img src="assets/certs/fortinet-sp1.png" alt="Fortinet Cybersecurity and Cloud Fundamentals 1.0" width="100" height="100" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/92cf32af-1d91-4d8d-94dd-151a461506b3/public_url"><img src="assets/certs/cisco-intro.png" alt="Cisco Introduction to Cybersecurity" width="100" height="100" /></a>
 
 <br /><br />
 
@@ -74,7 +76,7 @@ Reverse engineering and traffic analysis come in when a client, binary, or thick
 | ![Completed](assets/theme/status-completed.svg) | OPSWAT Introduction to Critical Infrastructure Protection (ICIP) | OPSWAT |
 | ![Completed](assets/theme/status-completed.svg) | Fortinet NSE 1 Certified in Cybersecurity | Fortinet |
 | ![Completed](assets/theme/status-completed.svg) | Fortinet Cybersecurity and Cloud Fundamentals 1.0 | Fortinet |
-| ![In Progress](assets/theme/status-progress.svg) | Introduction to Cybersecurity | Cisco |
+| ![Completed](assets/theme/status-completed.svg) | Introduction to Cybersecurity | Cisco |
 | ![In Progress](assets/theme/status-progress.svg) | Fortinet NSE 2 Network Security Associate | Fortinet |
 | ![In Progress](assets/theme/status-progress.svg) | Shell Scripting Using Bash | The Linux Foundation |
 | ![In Progress](assets/theme/status-progress.svg) | Zero2Automated: Malware Reverse Engineering | Zero2Automated |
@@ -180,7 +182,7 @@ Reverse engineering and traffic analysis come in when a client, binary, or thick
 <p align="center"><strong>Study</strong></p>
 
 - **PortSwigger Academy** for the bug classes, carried onto a live program when that program's scope and behavior support the same issue.
-- **Cisco Introduction to Cybersecurity**, **Fortinet NSE 2**, and **CompTIA Security+** for the foundations under the testing.
+- **Fortinet NSE 2** and **CompTIA Security+** for the foundations under the testing.
 - **Shell scripting** (The Linux Foundation) and **Python** (DataCamp) so enumeration and notes stay repeatable.
 - **Zero2Automated** with **Ghidra** and **x64dbg**, for clients and binaries that show up inside an external scope: what they trust, what they check, and where that check fails.
 
