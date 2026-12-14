@@ -36,11 +36,11 @@ root@root:~# cat /etc/motto
 
 <h3 align="center">About<br><img src="assets/theme/title-line.svg" width="58" height="2" alt=""></h3>
 
-I test web applications and public APIs from outside the trust boundary. The work is black-box and external: scope first, then the hosts, parameters, roles, and flows an outsider can actually reach. I follow authentication, access control, and business logic until a behavior is reproducible.
+I learned applications from the outside, the way someone with intent does: no source, no welcome, only the request that can be sent and the trust decision that should have held. I still test that way. External. Black-box. Web applications and public APIs. What changed is the line. Scope is read before the traffic that matters, and the result is a report a team can ship.
 
-The record so far is one resolved HackerOne report, filed as **cryptography**, with the same handle on Bugcrowd and Intigriti. A submission leaves when the asset is in scope, the reproduction is stable, and the impact is real. The write-up carries root cause, reproduction, impact, and a remediation a developer can ship.
+I map what an outsider can actually reach. Hosts, parameters, roles, session, and the flows a real user is given. Then authentication, access control between those roles, and business logic, until a behavior is reproducible or it is dropped. A client or a binary gets the same reading when it sits on that public surface.
 
-Reverse engineering and traffic analysis come in when a client, binary, or thick component sits on that external surface. Helpers and notes stay private until they are accurate enough to publish: tests, error handling, and a short example.
+On HackerOne I file as **cryptography**. One report is resolved. A submission leaves when the asset is in scope, the reproduction is stable, and the impact is specific: root cause, the steps, what it reaches, and a remediation. Notes and helpers stay private until they are accurate enough to publish.
 
 <p align="center"><img src="assets/theme/attacker-line.svg" width="500" alt="Black-box from the outside. Precise in the report."></p>
 
