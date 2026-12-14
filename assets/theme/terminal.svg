@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="root@root:~# whoami. Security Researcher. root@root:~# cat /etc/motto. All computers are broken, in one way or another. I just like finding out how.">
+  <rect width="960" height="150" rx="6" fill="#000000"/>
+  <g fill="#00FF00" font-family="Consolas, 'Courier New', monospace" font-size="16" text-anchor="middle">
+    <text x="480" y="38">root@root:~# whoami</text>
+    <text x="480" y="62">&gt; Security Researcher</text>
+    <text x="480" y="110">root@root:~# cat /etc/motto</text>
+    <text x="480" y="134">&gt; All computers are broken, in one way or another. I just like finding out how.</text>
+  </g>
+</svg>
