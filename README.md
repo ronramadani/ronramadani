@@ -42,8 +42,6 @@ I map what an outsider can actually reach. Hosts, parameters, roles, session, an
 
 On HackerOne I file as **cryptography**. One report is resolved. A submission leaves when the asset is in scope, the reproduction is stable, and the impact is specific: root cause, the steps, what it reaches, and a remediation. Notes and helpers stay private until they are accurate enough to publish.
 
-<p align="center"><img src="assets/theme/attacker-line.svg" width="500" alt="Black-box from the outside. Precise in the report."></p>
-
 <img src="assets/theme/rule.svg" width="100%" height="8" alt="" />
 
 <a id="certs"></a>
