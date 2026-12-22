@@ -179,7 +179,7 @@ For encrypted mail or a signed message, use the key below.
 <details>
 <summary>GPG public key</summary>
 
-<div align="left">
+<div align="center">
 
 <pre>
 -----BEGIN PGP PUBLIC KEY BLOCK-----
