@@ -10,6 +10,7 @@
 
 [![Location](https://img.shields.io/badge/Kosovo-Pristina-21262d?style=flat&logo=googlemaps&logoColor=58A6FF)](https://en.wikipedia.org/wiki/Pristina)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-21262d?style=flat&logo=hackerone&logoColor=white)](https://hackerone.com/cryptography)
+[![Intigriti](https://img.shields.io/badge/Intigriti-Profile-21262d?style=flat&logo=intigriti&logoColor=white)](https://app.intigriti.com/profile/cryptography)
 
 </div>
 
